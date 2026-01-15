@@ -7,13 +7,7 @@ func sqrt(_ x: Int) throws -> Int {
     if x < 1 || x > 100_000{
         throw SqrtError.outBound
     }
-    for i in 0...100 {
-        if i * i == x {
-            return i
-        }
-    }
-    throw SqrtError.noRoot
-    
+    for i in 0...100 { 
 }
 
 
